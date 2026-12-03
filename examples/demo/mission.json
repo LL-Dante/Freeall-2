@@ -1,0 +1,14 @@
+[
+  {
+    "task": "Raccogli i requisiti",
+    "status": "done"
+  },
+  {
+    "task": "Scrivi il piano",
+    "status": "done"
+  },
+  {
+    "task": "Verifica il risultato",
+    "status": "todo"
+  }
+]
