@@ -1,0 +1,4 @@
+# Replace the placeholder with a model tag/alias already installed in Ollama.
+FROM REPLACE_WITH_YOUR_LOCAL_MODEL
+# Tune to the tested memory budget and runtime capabilities.
+PARAMETER num_ctx 16384
